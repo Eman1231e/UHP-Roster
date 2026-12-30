@@ -1,0 +1,12 @@
+{
+  "name": "uhp-roster-sync",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {"node": ">=22.13.0"},
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test",
+    "inspect": "node src/inspect.js"
+  }
+}
